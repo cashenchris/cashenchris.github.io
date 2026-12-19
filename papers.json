@@ -1,0 +1,428 @@
+{
+  "topics": {
+    "coxeter": "Coxeter groups",
+    "hierarchy": "Hierarchical hyperbolicity",
+    "medians": "Coarse medians",
+    "permutations": "Permutation groups",
+    "cayley": "Cayley graphs",
+    "morse": "Morse geometry",
+    "actions": "Acylindrical actions",
+    "boundaries": "Boundaries",
+    "qi": "Quasiisometry",
+    "raags": "Right-angled Artin groups",
+    "snowflake": "Snowflake groups",
+    "cones": "Asymptotic cones",
+    "free": "Free groups",
+    "relator": "One-relator groups",
+    "contraction": "Contraction",
+    "cat": "CAT(0) spaces",
+    "growth": "Growth",
+    "small": "Small cancellation",
+    "divergence": "Divergence",
+    "splittings": "Splittings",
+    "lines": "Line patterns",
+    "geometric": "Virtual geometricity",
+    "bns": "BNS invariant",
+      "tubular": "Tubular groups",
+      "compute": "Experimental and computational group theory"
+  },
+  "papers": [
+    {
+      "title": "Hierarchical hyperbolicity of Coxeter groups",
+      "authors": "Cashen, Chu, Tao",
+      "date": "2026-11-12",
+      "arxiv": "2611.17426",
+      "topics": ["coxeter", "hierarchy", "medians"],
+      "openAccess": {
+        "type": "green",
+        "url": "https://cashenchris.github.io/publications/CoxrelHHG.pdf"
+      }
+    },
+    {
+      "title": "Hyperbolic models and stability recognition for Coxeter groups",
+      "authors": "Cashen, Chu, Tao",
+      "date": "2026-08-17",
+      "arxiv": "2608.17036",
+      "topics": ["coxeter", "morse", "actions"],
+      "openAccess": {
+        "type": "green",
+        "url": "https://cashenchris.github.io/publications/Coxeter_hyperbolic.pdf"
+      }
+    },
+    {
+      "title": "Biggs tree groups",
+      "authors": "Cashen",
+      "date": "2025-11-17",
+      "arxiv": "2511.13292",
+      "topics": ["permutations", "cayley"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://doi.org/10.26493/1855-3974.3793.1fa"
+      },
+      "journal": {
+        "name": "Ars Mathematica Contemporanea",
+        "details": "(in press)",
+        "url": "https://doi.org/10.26493/1855-3974.3793.1fa"
+      }
+    },
+    {
+      "title": "Conformal dimension bounds, Pontryagin sphere boundaries, and algebraic fibering of right-angled Coxeter groups",
+      "authors": "Cashen, Dani, Schreve, Stark",
+      "date": "2025-10-03",
+      "arxiv": "2510.03430",
+      "topics": ["coxeter", "boundaries", "qi"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/PontryaginBoundaries.pdf"
+      },
+      "journal": {
+        "name": "International Mathematics Research Notices",
+        "details": "(2026)",
+        "url": "https://doi.org/10.1093/imrn/rnag144"
+      }
+    },
+    {
+      "title": "RAAGedy right-angled Coxeter groups",
+      "authors": "Cashen, Dani, Edletzberger, Karrer",
+      "date": "2025-06-20",
+      "arxiv": "2506.16789",
+	"topics": ["coxeter", "raags", "qi","compute"],
+      "openAccess": {
+        "type": "green",
+        "url": "https://cashenchris.github.io/publications/RAAGedy.pdf"
+      }
+    },
+    {
+      "title": "RAAGedy right-angled Coxeter groups II: in the quasiisometry class of the tree RAAGs",
+      "authors": "Cashen",
+      "date": "2025-04-09",
+      "arxiv": "2504.06911",
+      "topics": ["coxeter", "raags", "qi"],
+      "openAccess": {
+        "type": "green",
+        "url": "https://cashenchris.github.io/publications/RAAGedyII.pdf"
+      },
+      "journal": {
+        "name": "Proceedings of the American Mathematical Society",
+        "details": "(2025)",
+        "url": "https://doi.org/10.1090/proc/17393"
+      }
+    },
+    {
+      "title": "Visual right-angled Artin subgroups of two-dimensional right-angled Coxeter groups",
+      "authors": "Cashen, Edletzberger",
+      "date": "2024-05-08",
+      "arxiv": "2405.04817",
+      "topics": ["coxeter", "raags"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/VisualRAAG.pdf"
+      },
+      "journal": {
+        "name": "Journal of Group Theory",
+        "details": "(2025)",
+        "url": "https://doi.org/10.1515/jgth-2024-0109"
+      }
+    },
+    {
+      "title": "Asymptotic cones of snowflake groups and the strong shortcut property",
+      "authors": "Cashen, Hoda, Woodhouse",
+      "date": "2022-02-23",
+      "arxiv": "2202.11626",
+      "topics": ["snowflake", "cones", "cayley"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/snow.pdf"
+      },
+      "journal": {
+        "name": "Algebraic & Geometric Topology",
+        "details": "(2025)",
+        "url": "https://doi.org/10.2140/agt.2025.25.3429"
+      }
+    },
+    {
+      "title": "Short, highly imprimitive words yield hyperbolic one-relator groups",
+      "authors": "Cashen,  Hoffmann",
+      "date": "2020-06-29",
+      "arxiv": "2006.15923",
+	"topics": ["free", "relator", "compute"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/imprimitivity.pdf"
+      },
+      "journal": {
+        "name": "Experimental Mathematics",
+        "details": "(2023)",
+        "url": "https://doi.org/10.1080/10586458.2021.1982079"
+      }
+    },
+    {
+      "title": "Morse subsets of CAT(0) spaces are strongly contracting",
+      "authors": "Cashen",
+      "date": "2018-10-04",
+      "arxiv": "1810.02119",
+      "topics": ["morse", "contraction", "cat"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/MorseCATzero.pdf"
+      },
+      "journal": {
+        "name": "Geometriae Dedicata",
+        "details": "(2020)",
+        "url": "https://doi.org/10.1007/s10711-019-00457-x"
+      }
+    },
+    {
+      "title": "Cogrowth for group actions with strongly contracting elements",
+      "authors": "Arzhantseva, Cashen",
+      "date": "2018-03-15",
+      "arxiv": "1803.05782",
+      "topics": ["growth", "contraction"],
+      "openAccess": {
+        "type": "green",
+        "url": "https://phaidra.univie.ac.at/o:1086520"
+      },
+      "journal": {
+        "name": "Ergodic Theory and Dynamical Systems",
+        "details": "(2020)",
+        "url": "https://doi.org/10.1017/etds.2018.123"
+      }
+    },
+    {
+      "title": "A metrizable topology on the contracting boundary of a group",
+      "authors": "Cashen, Mackay",
+      "date": "2017-03-04",
+      "arxiv": "1703.01482",
+      "topics": ["boundaries", "morse", "qi"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://doi.org/10.1090/tran/7544"
+      },
+      "journal": {
+        "name": "Transactions of the American Mathematical Society",
+        "details": "(2019)",
+        "url": "https://doi.org/10.1090/tran/7544"
+      }
+    },
+    {
+      "title": "Quasi-isometries need not induce homeomorphisms of contracting boundaries with the Gromov product topology",
+      "authors": "Cashen",
+      "date": "2016-05-05",
+      "arxiv": "1605.01660",
+      "topics": ["boundaries", "qi", "morse"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/GromovBoundary.pdf"
+      },
+      "journal": {
+        "name": "Analysis and Geometry in Metric Spaces",
+        "details": "(2016)",
+        "url": "https://doi.org/10.1515/agms-2016-0011"
+      }
+    },
+    {
+      "title": "Negative curvature in graphical small cancellation groups",
+      "authors": "Arzhantseva, Cashen, Gruber, Hume",
+      "date": "2016-02-11",
+      "arxiv": "1602.03767",
+      "topics": ["small", "morse", "contraction"],
+      "openAccess": {
+        "type": "green",
+        "url": "http://phaidra.univie.ac.at/o:761714"
+      },
+      "journal": {
+        "name": "Groups, Geometry and Dynamics",
+        "details": "(2019)",
+        "url": "https://doi.org/10.4171/GGD/498"
+      }
+    },
+    {
+      "title": "Quasi-isometries between groups with two-ended splittings",
+      "authors": "Cashen,  Martin",
+      "date": "2016-01-26",
+      "arxiv": "1601.07147",
+      "topics": ["splittings", "boundaries", "qi"],
+      "openAccess": {
+        "type": "gold",
+        "url": "http://phaidra.univie.ac.at/o:537489"
+      },
+      "journal": {
+        "name": "Mathematical Proceedings of the Cambridge Philosophical Society",
+        "details": "(2017)",
+        "url": "https://doi.org/10.1017/S0305004116000530"
+      }
+    },
+    {
+      "title": "Characterizations of Morse quasi-geodesics via superlinear divergence and sublinear contraction",
+      "authors": "Arzhantseva, Cashen,  Gruber,  Hume",
+      "date": "2016-01-08",
+      "arxiv": "1601.01897",
+      "topics": ["morse", "contraction", "divergence"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/MDC.pdf"
+      },
+      "journal": {
+        "name": "Documenta Mathematica",
+        "details": "(2017)",
+        "url": "https://doi.org/10.4171/DM/592"
+      }
+    },
+    {
+      "title": "Mapping tori of free group automorphisms, and the Bieri–Neumann–Strebel invariant of graphs of groups",
+      "authors": "Cashen,  Levitt",
+      "date": "2014-12-30",
+      "arxiv": "1412.8582",
+      "topics": ["free", "splittings", "bns"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/fibrations.pdf"
+      },
+      "journal": {
+        "name": "Journal of Group Theory",
+        "details": "(2016)",
+        "url": "https://doi.org/10.1515/jgth-2015-0038"
+      }
+    },
+      {
+      "title": "Quasi-isometry classification for [right-angled Coxeter groups defined by suitable subdivisions of] complete graphs",
+      "authors": "Cashen,  Dani, Thomas",
+      "date": "2017-10-20",
+      "arxiv": "1402.6224v5",
+      "topics": ["coxeter", "lines", "qi"],
+      "openAccess": {
+        "type": "green",
+        "url": "https://arxiv.org/abs/1402.6224v5"
+      },
+      "journal": {
+        "name": "Journal of Topology",
+        "details": "(2017)",
+        "url": "https://doi.org/10.1112/topo.12033"
+      }
+    },
+    {
+      "title": "Virtual geometricity is rare",
+      "authors": "Cashen,  Manning",
+      "date": "2014-07-29",
+      "arxiv": "1407.7834",
+	"topics": ["free", "geometric", "compute"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/vg.pdf"
+      },
+      "journal": {
+        "name": "LMS Journal of Computation and Mathematics",
+        "details": "(2015)",
+        "url": "https://doi.org/10.1112/S1461157015000108"
+      }
+    },
+    {
+      "title": "Growth tight actions of product groups",
+      "authors": "Cashen, Tao",
+      "date": "2014-04-16",
+      "arxiv": "1404.4335",
+      "topics": ["growth", "contraction", "cayley"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://dx.doi.org/10.4171/GGD/364"
+      },
+      "journal": {
+        "name": "Groups, Geometry and Dynamics",
+        "details": "(2016)",
+        "url": "https://doi.org/10.4171/GGD/364"
+      }
+    },
+    {
+      "title": "Growth tight actions",
+      "authors": "Arzhantseva, Cashen, Tao",
+      "date": "2014-01-02",
+      "arxiv": "1401.0499",
+      "topics": ["growth", "contraction", "snowflake"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/GTA.pdf"
+      },
+      "journal": {
+        "name": "Pacific Journal of Mathematics",
+        "details": "(2015)",
+        "url": "https://doi.org/10.2140/pjm.2015.278.1"
+      }
+    },
+    {
+      "title": "A geometric proof of the structure theorem for cyclic splittings of free groups",
+      "authors": "Cashen",
+      "date": "2012-08-17",
+      "arxiv": "1208.3652",
+      "topics": ["free", "splittings"],
+      "openAccess": {
+        "type": "gold",
+        "url": "http://phaidra.univie.ac.at/o:537493"
+      },
+      "journal": {
+        "name": "Topology Proceedings",
+        "details": "(2017)",
+        "url": "https://topology.nipissingu.ca/tp/reprints/v50/tp50024.pdf"
+      }
+    },
+    {
+      "title": "Splitting line patterns in free groups",
+      "authors": "Cashen",
+      "date": "2010-09-13",
+      "arxiv": "1009.2492",
+      "topics": ["free", "splittings", "lines", "geometric"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://cashenchris.github.io/publications/Splitting.pdf"
+      },
+      "journal": {
+        "name": "Algebraic & Geometric Topology",
+        "details": "(2016)",
+        "url": "https://doi.org/10.2140/agt.2016.16.621"
+      }
+    },
+    {
+      "title": "Line patterns in free groups",
+      "authors": "Cashen, Macura",
+      "date": "2010-06-10",
+      "arxiv": "1006.2123",
+      "topics": ["free", "qi", "lines"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://dx.doi.org/10.2140/gt.2011.15.1419"
+      },
+      "journal": {
+        "name": "Geometry & Topology",
+        "details": "(2011)",
+        "url": "https://doi.org/10.2140/gt.2011.15.1419"
+      }
+    },
+    {
+      "title": "Computing the maximum slope invariant in tubular groups",
+      "authors": "Cashen",
+      "date": "2009-12-31",
+      "arxiv": "1001.0086",
+      "topics": ["tubular", "qi"],
+      "openAccess": {
+        "type": "green",
+        "url": "https://arxiv.org/abs/1001.0086"
+      },
+      "status": "Note"
+    },
+    {
+      "title": "Quasi-isometries between tubular groups",
+      "authors": "Cashen",
+      "date": "2007-07-10",
+      "arxiv": "0707.1502",
+      "topics": ["tubular", "qi", "snowflake"],
+      "openAccess": {
+        "type": "gold",
+        "url": "https://dx.doi.org/10.4171/GGD/92"
+      },
+      "journal": {
+        "name": "Groups, Geometry and Dynamics",
+        "details": "(2010)",
+        "url": "https://doi.org/10.4171/GGD/92"
+      }
+    }
+  ]
+}
